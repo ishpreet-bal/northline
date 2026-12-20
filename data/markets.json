@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T13:38:13-05:00",
-  "nextRefresh": "around 2:22 PM",
+  "updatedAt": "2026-12-20T17:34:41-05:00",
+  "nextRefresh": "around 6:22 PM",
   "generatedBy": "feeds (no AI)",
-  "headline": "Bitcoin $46,737 (−0.1%) · S&P 500 +1.46% · TSX +0.72% · oil $80.69",
-  "summary": "The S&P 500 is up 1.46% at about 7,301, the Nasdaq up 1.92%, the TSX up 0.72% at about 34,779 (last close). U.S. crude is $80.69 (−1.0%), gold $3,678, the 10-year yield 4.98%, the loonie 69.34 U.S. cents. Bitcoin is about $46,737 (−0.1% over 24 hours, −2.0% this week), ether about $1,542 (+0.2%), and all crypto together is worth about $1.73 trillion; Fear & Greed is 13 (Extreme Fear).",
+  "headline": "Bitcoin $46,154 (−2.3%) · S&P 500 +1.46% · TSX +0.72% · oil $80.69",
+  "summary": "The S&P 500 is up 1.46% at about 7,301, the Nasdaq up 1.92%, the TSX up 0.72% at about 34,779 (last close). U.S. crude is $80.69 (−1.0%), gold $3,678, the 10-year yield 4.98%, the loonie 69.34 U.S. cents. Bitcoin is about $46,154 (−2.3% over 24 hours, −3.2% this week), ether about $1,528 (−2.4%), and all crypto together is worth about $1.71 trillion; Fear & Greed is 13 (Extreme Fear).",
   "mood": {
     "crypto": {
       "label": "Fearful",
-      "why": "Bitcoin is down 0.1% over 24 hours and down 2.0% this week, and the Fear & Greed index reads 13 (Extreme Fear)."
+      "why": "Bitcoin is down 2.3% over 24 hours and down 3.2% this week, and the Fear & Greed index reads 13 (Extreme Fear)."
     },
     "stocks": {
       "label": "Risk-on",
@@ -15,6 +15,24 @@
     }
   },
   "drivers": [
+    {
+      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "detail": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling. (The Block.)",
+      "effect": "bearish",
+      "assets": "Crypto"
+    },
+    {
+      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+      "detail": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto. (The Block.)",
+      "effect": "mixed",
+      "assets": "Crypto"
+    },
+    {
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "detail": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review. (Cointelegraph.)",
+      "effect": "mixed",
+      "assets": "Bitcoin, Crypto, Tech and chip stocks"
+    },
     {
       "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
       "detail": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers. (The Block.)",
@@ -26,24 +44,6 @@
       "detail": "She and her husband had upgraded to a larger detached home, then struggled to sell their townhouse (Globe and Mail.)",
       "effect": "mixed",
       "assets": "Broad market"
-    },
-    {
-      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "detail": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul. (Decrypt.)",
-      "effect": "mixed",
-      "assets": "Crypto"
-    },
-    {
-      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-      "detail": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC. (The Block.)",
-      "effect": "mixed",
-      "assets": "Crypto"
-    },
-    {
-      "title": "How the fight against financial crime is helping criminals",
-      "detail": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk. (Cointelegraph.)",
-      "effect": "mixed",
-      "assets": "Bitcoin"
     }
   ],
   "crypto": [
@@ -51,29 +51,29 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "move": "Down 0.1% in 24h and down 2.0% this week, at about $46,737 (down 21% over 30 days)",
-      "why": "Recent coverage: “Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'” (The Block); “Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days” (PrimeXBT); “Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists” (Bitcoin News).",
-      "meaning": "It is 63% below its all-time high of $126,080 and has a market value of about $940.4 billion. The downtrend over the past month is the bigger picture to keep in mind.",
+      "move": "Down 2.3% in 24h and down 3.2% this week, at about $46,154 (down 20% over 30 days)",
+      "why": "Recent coverage: “Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein” (Benzinga); “$9.8B in Bitcoin options expire on Deribit Friday, with 98% needing a rally” (Crypto Briefing); “Why analysts are seeing Bitcoin’s fall to $45K as the perfect setup to 2027’s rebound” (AMBCrypto).",
+      "meaning": "It is 63% below its all-time high of $126,080 and has a market value of about $929.6 billion. The downtrend over the past month is the bigger picture to keep in mind.",
       "outlook": {
-        "lean": "sideways",
+        "lean": "unclear",
         "confidence": "low",
         "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $47,280 would show buyers in control; the next reference is about $47,683, where it traded a week ago.",
+        "bullCase": "Breaking above the 24-hour high of about $47,280 would show buyers in control; the next reference is about $47,689, where it traded a week ago.",
         "bearCase": "Falling below the 24-hour low of about $46,059 would point to more selling.",
         "watch": "Daily ETF flows, the Fed and U.S. bond yields, and whether price holds its 24-hour range."
       },
       "sources": [
         {
-          "title": "The Block: Bitcoin developers clash over Hashstone quantum upgrade as Waystone…",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWmdQMkZkU0pnT3pNT1lIOElLTVR2eGVpLW5qVm5wZ18tZ0tkR0J5Y01nSlpJMGJNYkdwb1ZxenF4VHZ0SHNhZmM4UkNrYTF2THFWNG1fQWNrRDZIWGxJWGt1ZE5fNXZjLUNVdmxWMW9kOU5DS0tUTG1FT1FNblBXd3FmcXNTSWJBS1poRFhGTHNlaEx3UFo5VUR5S1hRSzlIZlpsOFVza0ZMbFNzR3pGMF9uUUN3SWMzaG53aDg4QXViYU1PUW1OblVvVngtNm4zZDhqSkVnYWstUURoZ3dsOFdKY3BZS1NJQnlFNXFXSQ?oc=5"
+          "title": "Benzinga: Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered,…",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3lkTWRfdE1wSjNNbkl3b2pIT2J0UXB4YUhvV3VsSU1TR0xfZUNqc2MzTzNNLXhTWTlHZzJGTVdoQWlrTVpnbGwzTUZsYzRwUjVJa1lOdm5wSUE2d0F0ZEhZTHo4YTZjMzVkZklRejFZb1FsOVhCWC0ySnd0SjFvNm9JMWltNEsxNGVWbTN2TUkzajg4VHIzQUtJYzZMd1p1TzU0NHRtUkpqdEs0d3Q1dU1XOE5RSXN2M0xLX2ZTMzU2ZXJIVWVzUldXNTBWWnEzbE9HdGVqYw?oc=5"
         },
         {
-          "title": "PrimeXBT: Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXBIQ21vcHZaRUlneWZlZUVNQzdlRkJZVzlvd3I1RlR5eFppTWluV1VwWkJEVFhRZFRKOXR4bl9Kd2lBRFhXMVpVZUlEYUpSS1paSzNUXzFwMi16RndQZHotVUxHV2oxems1d2gxRXFjYTJZVFA0Q1Q5aV92UGhhUVNJRGZJQXQyUmFtRG9mNV9Gb3lsODE4TnBTQQ?oc=5"
+          "title": "Crypto Briefing: $9.8B in Bitcoin options expire on Deribit Friday, with 98% needing a rally",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CZkxDRVpCWVROWG55NEFMZjFYbkNoZ05lSm1idmdDWXBrdFdUVjBDQnpTZlZrcEd6TS1BQno1M0hFRlpvSzQyNzgzWnJnWllsMG9PNFVleW9qMW5mU1pWZ2RfS1BtZmotZkp0TmI5azJXQ1U?oc=5"
         },
         {
-          "title": "Bitcoin News: Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3JkSTlhSkN6MHhnVFZHM1RFQkMyZjdubGNWWnJPRUMtZDlTVG5ZXzZSWUdfaWFlc0JBSC1zcHJwMzFJakZpNVI1clFaLWk2YUhOdjYwU0JCWkdrbE01THBJQS1hSlExX0U2VkJaRnlyT1ZINjV6bEZXcGV3ZG1uSTlJS2tjMVN2Rk5jOExBcXdfdEJkdEZTWmZsdk9pYmpKbllTVEFhM1k?oc=5"
+          "title": "AMBCrypto: Why analysts are seeing Bitcoin’s fall to $45K as the perfect setup to…",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUkExYk9xMnBZbGJkdkxaczJhanBpeTJhQnpKV0FJajZXblExaFl3dXBsYy1nMWRHM2xJQ1ktVy1xdHdoaGgyUTRpdHZiS3dZX2p3M1dXOS1BejRXTzRkSU15ek5HcXk2dElsVmt0Z2xEQkcxbzVKSVFRZlo5T3NUWHhmMEZGbUlwaDlPYUZjZUFjMnd5Y0JqaXhOb3MycFZSbTY3VTlNUnY?oc=5"
         },
         {
           "title": "CoinGecko: Bitcoin price and data",
@@ -85,29 +85,29 @@
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "move": "Up 0.2% in 24h and up 5.4% this week, at about $1,542 (down 6% over 30 days)",
-      "why": "Recent coverage: “1 ETH to BUNKER - Ethereum to Bunker Mode Live Exchange Rate” (Bleap); “Polymarket traders give Ethereum an 8% chance o...” (Pluang); “Ether (ETH) Price, real-time quote and news – Google Finance” (Google). Bitcoin moved −0.1% over the same 24 hours, so this looks like a market-wide move rather than coin-specific news.",
-      "meaning": "It is 69% below its all-time high of $4,946 and has a market value of about $188.7 billion. Price action has been fairly contained for a crypto asset.",
+      "move": "Down 2.4% in 24h and up 4.0% this week, at about $1,528 (down 4% over 30 days)",
+      "why": "Recent coverage: “1 ETH to HUG - Ethereum to Cuddle-1 Live Exchange Rate” (Bleap); “Crypto Taxes in 2027: What Bitcoin, XRP and Ethereum Holders Need to Know” (Coinpaper); “Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer” (BigGo Finance). Bitcoin moved −2.3% over the same 24 hours, so this looks like a market-wide move rather than coin-specific news.",
+      "meaning": "It is 69% below its all-time high of $4,946 and has a market value of about $187.1 billion. Price action has been fairly contained for a crypto asset.",
       "outlook": {
         "lean": "unclear",
         "confidence": "low",
         "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $1,572 would show buyers in control; the next reference is about $1,639, where it traded a month ago.",
-        "bearCase": "Falling below the 24-hour low of about $1,522 would point to more selling; about $1,464, where it traded a week ago, is the next reference.",
+        "bullCase": "Breaking above the 24-hour high of about $1,572 would show buyers in control; the next reference is about $1,590, where it traded a month ago.",
+        "bearCase": "Falling below the 24-hour low of about $1,522 would point to more selling; about $1,470, where it traded a week ago, is the next reference.",
         "watch": "Daily ETF flows, the Fed and U.S. bond yields, and whether price holds its 24-hour range."
       },
       "sources": [
         {
-          "title": "Bleap: 1 ETH to BUNKER - Ethereum to Bunker Mode Live Exchange Rate",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4Y0dNMEpMakJhaUhGWjdHMngyU09DZzhsUXNtYmRYbk03S2dCRnJrdXdkQ0FOUnpyV054WnlpSHF6OXVta25tYTRfdGM3WnRqbEQ2TmhweG9CdDh2OG0xXzAxVlNYQzQ4RGFrVm5IZ2o?oc=5"
+          "title": "Bleap: 1 ETH to HUG - Ethereum to Cuddle-1 Live Exchange Rate",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNcFdMYUNjLVBRQlFTQ1phZE84NTk2NmNKQklkNUZITUxfbWdZQlUwTHNYR00tc2xCT0pIaUxxWEt1Rzh4MG1MSkt4X1psbEFmTEVBdFg0Rnk4eVJNZE92dA?oc=5"
         },
         {
-          "title": "Pluang: Polymarket traders give Ethereum an 8% chance o...",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHRkWXZNbkNqREcxeXk1R21rWXZjdGUwY3FVeE1HZjl3RHNfd3B2aE82UURIYlZUMml2Y28wb2dpdTdWbkFOUl9UbHB0MDI2UUFkNzN0cEdsR1daREdSSnZYX2VnSWFoNHZNenJVSGFMbWJnXzVEY2kwemF3bDRqMVlqcjhVSVVBX1lRdXhB?oc=5"
+          "title": "Coinpaper: Crypto Taxes in 2027: What Bitcoin, XRP and Ethereum Holders Need to Know",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmRKN0hMZjZCN0NrZ1ZPSjlEMXZQMWVZdUhGZmMzYmFwZmIxMDZzNHVvZ2tLOUc0dzdTV1pobHNNOFlHVjdMMEtHeHpYbk9zcnYzb01GLXdSWUE1LTlETjFmNzhCU08tLXJlLW91WHp5WmpybGNic250X1Jpa2o3UkF4b25OWm8zVzRFOWNZMkpheWZ2QjJrMzlzOFg5RjRE?oc=5"
         },
         {
-          "title": "Google: Ether (ETH) Price, real-time quote and news – Google Finance",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjLXdDdWhTQ0NCTktoWHlMQkZtMlIyaXNIVkpGS1lJbEI5VUlvMnhvNnA2a1p6a2RpeF94NXhiWWZWQS1JSURReS14ZElMUTFzZnhqWUJ3RVpnaDIxeHItNFI0cw?oc=5"
+          "title": "BigGo Finance: Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWThwY1NNRXBoQk9lekJmQTRvYUEtQlExem51cjgzNWtRNENmQ0d1M3pLTVdZTlNVNUFSODROcmhLUTE0SGpzTG9TXy1NTXg4V1R3eW45eGd6aGxRdm5QajJBRUZPOTNqU1NQWmdtLS03X2ExOEE?oc=5"
         },
         {
           "title": "CoinGecko: Ethereum price and data",
@@ -119,29 +119,29 @@
       "id": "bitway",
       "symbol": "BTW",
       "name": "Bitway",
-      "move": "Down 42.3% in 24h and down 57.7% this week, at about $1.99 (up 195% over 30 days)",
-      "why": "Recent coverage: “Bitway plunged 57.48% to $1.51, the steepest 24...” (Pluang); “Bitway fell 14.19% to $3.03, the steepest drop among the 89 largest cryptocurrencies.” (Pluang); “Bitway Leads Crypto Declines With a 14.19% Drop to $3.03” (www.tokenpost.com). That is 42.2 points worse than bitcoin (−0.1%), so something specific to this coin is likely driving it.",
+      "move": "Down 42.1% in 24h and down 55.4% this week, at about $1.97 (up 201% over 30 days)",
+      "why": "Recent coverage: “Bitway fell 44.50% to $1.87, the steepest loss among the 89 largest cryptocurrencies in a Dec. 20 snapshot.” (Pluang); “Bitway Falls 44.50% to $1.87 as Crypto Decliners Edge Gainers” (www.tokenpost.com); “Bitway plunged 57.48% to $1.51, the steepest 24...” (Pluang). That is 39.7 points worse than bitcoin (−2.3%), so something specific to this coin is likely driving it.",
       "meaning": "It is 61% below its all-time high of $5.11 and has a market value of about $1.4 billion. Moves this big in a day are often partly reversed, so expect large swings either way.",
       "outlook": {
         "lean": "unclear",
         "confidence": "low",
         "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $3.50 would show buyers in control; the next reference is about $4.71, where it traded a week ago.",
-        "bearCase": "Falling below the 24-hour low of about $1.38 would point to more selling; about $0.6739, where it traded a month ago, is the next reference.",
+        "bullCase": "Breaking above the 24-hour high of about $3.50 would show buyers in control; the next reference is about $4.42, where it traded a week ago.",
+        "bearCase": "Falling below the 24-hour low of about $1.38 would point to more selling; about $0.6553, where it traded a month ago, is the next reference.",
         "watch": "Whether it holds between $1.38 and $3.50, trading volume, and bitcoin's direction."
       },
       "sources": [
         {
+          "title": "Pluang: Bitway fell 44.50% to $1.87, the steepest loss among the 89 largest…",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWUNueUVfaEdZYmZyUE1ORlJkOUxoZ2V0M0VyMGk1Q3lxUm1tWUVNc3pPM3lBNkUwWjRlWnBVdVhiYUdjSDkwbGdqRndxSXJHa2xBTndkY3VHa3dscVFOeGxKY05RWjlJaWFLUXFzNE1fYUZlLU9GLTZQcDZ2V0ZDRmdKQkdBRDRMRW4wX2hsajVHYXJB?oc=5"
+        },
+        {
+          "title": "www.tokenpost.com: Bitway Falls 44.50% to $1.87 as Crypto Decliners Edge Gainers",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSUDMtZlM1MnZLc014YmJYcTVqSjlZTndZb0VqcmhfVllDVGwxaGtBbmxaZGQ0SnJTUWxRWXVVdUxaQkZnM3hSWUxBNVp4SHAzY1hoWXpkZHBjdw?oc=5"
+        },
+        {
           "title": "Pluang: Bitway plunged 57.48% to $1.51, the steepest 24...",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0d2UFFxTnVsVl9iSkw2QWdxWmV5ZXVRMGtCMFEwZ0FpV3l3dGdnMlZfeExNN1k1N05odTk4ekkxMmhWT3ZxOXh4R3pyT0llQnJmX1pURUVFY1hPUjVlcmZTSlBOODRoRmp4bmYzUW9iQnotc1V5VFRuMDNRVmVIMXctbXFWSGc?oc=5"
-        },
-        {
-          "title": "Pluang: Bitway fell 14.19% to $3.03, the steepest drop among the 89 largest…",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWmlyWUVGZy0xOGNIY01mT3dQb1hpbE8zaEhEdUl0UnVWNXR2ZmVpQmdkU1lmdUxtWmozakZCekd3OHQ4YUZHQ2FtcGR0WTJpRkJnZWdFZmY0NUQ4b19fRlZWb2dKcGo1Q3JyUkpJQkNUQVMyMmV0anpGd19pQmFPRlNENHliM0UtcjFuZFNKYW1HSTgxa0RzTEZsSQ?oc=5"
-        },
-        {
-          "title": "www.tokenpost.com: Bitway Leads Crypto Declines With a 14.19% Drop to $3.03",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRDh2clZId0NQbmRvSGlFcmh4MHJoOEQ5ZTJneUlfRUZub1p0aV9VaWhSSFYtRERNcWoyTWtRWWZfTDlRMzJsWHBUOGpnejdnZ2tPamgta3VDZw?oc=5"
         },
         {
           "title": "CoinGecko: Bitway price and data",
@@ -150,19 +150,113 @@
       ]
     },
     {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "move": "Down 15.4% in 24h and down 11.4% this week, at about $0.1891 (down 31% over 30 days)",
+      "why": "Recent coverage: “Late Ondo founder's mother wins Delaware ruling in fight for control of tokenization firm: WSJ” (The Block); “Court Backs Allman as Ondo CEO; De Bode Stays for Now” (Cryptonews.net); “Ondo leads tokenized ETF market with $434.1 million market cap, Token Terminal data shows” (Crypto Briefing). That is 13.1 points worse than bitcoin (−2.3%), so something specific to this coin is likely driving it.",
+      "meaning": "It is 91% below its all-time high of $2.14 and has a market value of about $922 million. Moves this big in a day are often partly reversed, so expect large swings either way.",
+      "outlook": {
+        "lean": "unclear",
+        "confidence": "low",
+        "horizon": "next few days",
+        "bullCase": "Breaking above the 24-hour high of about $0.2237 would show buyers in control; the next reference is about $0.2134, where it traded a week ago.",
+        "bearCase": "Falling below the 24-hour low of about $0.1895 would point to more selling.",
+        "watch": "Whether it holds between $0.1895 and $0.2237, trading volume, and bitcoin's direction."
+      },
+      "sources": [
+        {
+          "title": "The Block: Late Ondo founder's mother wins Delaware ruling in fight for control of…",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaDh4bHp5N0lmQ0RodER4a2FqVm5qLVZ4SDE0N3dVN0NlaHUzWnBJMmpCNzlMd2pFdU03WlNaOWlVTnNYTDFtWTNiQjMxTmJ5Qy05NGFEWVJLeUlUNTBpXy14eEp0T1lQMlpudTl1MWFLVTBWTERrM1o2NEFsSkVYZ1BsVDI1UDRZekluVGRiZEhGenRGNmJ0azltelVZQW05UUZQeUhTVjF3bHVCMHFpS1ZRM2Zqcjd3R2podkl1ZTBrTFN3WGdNNXpoeUdJbExCVGZsYm15Q1dNWW9nSjZ5OXpZdGs?oc=5"
+        },
+        {
+          "title": "Cryptonews.net: Court Backs Allman as Ondo CEO; De Bode Stays for Now",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYLWttYUdJWW1LWVdaWlFuWW1qVURXU3Q1Z3dzVm1RZXRGXzROYlJWZDBjbjRtX2ZoZk9nS2NJUjB3ZEtwSlhtOWJEUzdncjlZYjRXUi1B?oc=5"
+        },
+        {
+          "title": "Crypto Briefing: Ondo leads tokenized ETF market with $434.1 million market cap, Token…",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yRDBic0NTa0gzVnFhY2RvaG9JdHhjaXhicGE5MmJ5cnJnOFJ0S1dpVjZrdTVVRTNFWHlPeEZfVE5mUUFhblE1OXpIZHlKWmt1UEgtUWpKREp0OFJRWVRhc2xncmxxeEpVSDZNVXh4eW1nVWM?oc=5"
+        },
+        {
+          "title": "CoinGecko: Ondo price and data",
+          "url": "https://www.coingecko.com/en/coins/ondo-finance"
+        }
+      ]
+    },
+    {
+      "id": "ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "move": "Down 11.7% in 24h and up 25.0% this week, at about $0.1224 (up 31% over 30 days)",
+      "why": "Recent coverage: “Ethena price forecast: Volatility persists as downside risk remains above $0.1156 support” (Traders Union); “ENA at $0.13 Crosses an Arithmetic Price Level in the Latest Snapshot” (CoinMarketCap); “Boomer Opens $1.49 Million ENA Short, Ranks Third on Hyperliquid” (www.tokenpost.com). That is 9.4 points worse than bitcoin (−2.3%), so something specific to this coin is likely driving it.",
+      "meaning": "It is 92% below its all-time high of $1.52 and has a market value of about $1.7 billion. Moves this big in a day are often partly reversed, so expect large swings either way.",
+      "outlook": {
+        "lean": "unclear",
+        "confidence": "low",
+        "horizon": "next few days",
+        "bullCase": "Breaking above the 24-hour high of about $0.1357 would show buyers in control; the next reference is about $1.52, where it traded at its record.",
+        "bearCase": "Falling below the 24-hour low of about $0.1248 would point to more selling; about $0.0979, where it traded a week ago, is the next reference.",
+        "watch": "Whether it holds between $0.1248 and $0.1357, trading volume, and bitcoin's direction."
+      },
+      "sources": [
+        {
+          "title": "Traders Union: Ethena price forecast: Volatility persists as downside risk remains above…",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd3hILUxaZTdmUWxHdnBoc2pWSEc2VXM5aHdVa2xXbnMzUkJEQi00SzZWMy1nR1ZGOHV2dUJZWmg4dEExYXpxWDJRTHROTlo4eU5CVXctbzV3NVRNb2h6OGlsb1VfMHg5YXlZaXJ0ckpyeVZ6aTllVDdnLXpZRUpCdkQxYVc5cEZUNzl0ZDR1YmFhbERMNnBib2l1T09oMVFCSEE?oc=5"
+        },
+        {
+          "title": "CoinMarketCap: ENA at $0.13 Crosses an Arithmetic Price Level in the Latest Snapshot",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jWjZJVlY4RzVyWHBVR3ZsYTRESy1rWjNPb2ZNcDNoOXMtYjY0T3NOZ0RXZzBhNFVwWmNDdTdHMTlycFF0S25HVTVfTlJUdTQxdXB5anRxZnZLMVJFZ3NJdmRwREdNRUZPRlZ0MjZtZXc?oc=5"
+        },
+        {
+          "title": "www.tokenpost.com: Boomer Opens $1.49 Million ENA Short, Ranks Third on Hyperliquid",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56QVVOUkRBbTE0TUpVMWdrT3hyRklaTUtQMVVkMXZndzI3M0loUGUyVDdLN3VYNmdlSGZveHg2M29QaDhQeHoxQktDUTdGNEN6TlVwaE00MWhzdw?oc=5"
+        },
+        {
+          "title": "CoinGecko: Ethena price and data",
+          "url": "https://www.coingecko.com/en/coins/ethena"
+        }
+      ]
+    },
+    {
+      "id": "worldcoin-wld",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "move": "Down 9.0% in 24h and up 17.2% this week, at about $0.2395 (up 7% over 30 days)",
+      "why": "Recent coverage: “Worldcoin continues downward price move as oversold conditions fail to spark a rebound” (Traders Union). That is 6.7 points worse than bitcoin (−2.3%), so something specific to this coin is likely driving it.",
+      "meaning": "It is 98% below its all-time high of $11.74 and has a market value of about $920 million. Price action has been fairly contained for a crypto asset.",
+      "outlook": {
+        "lean": "unclear",
+        "confidence": "low",
+        "horizon": "next few days",
+        "bullCase": "Breaking above the 24-hour high of about $0.2652 would show buyers in control; the next reference is about $11.74, where it traded at its record.",
+        "bearCase": "Falling below the 24-hour low of about $0.2417 would point to more selling; about $0.2237, where it traded a month ago, is the next reference.",
+        "watch": "Whether it holds between $0.2417 and $0.2652, trading volume, and bitcoin's direction."
+      },
+      "sources": [
+        {
+          "title": "Traders Union: Worldcoin continues downward price move as oversold conditions fail to spark…",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmU0X0tuaV82c3hGTlhKeDkySnhlWTdkV21FUlY1U3QwQ2dmazB5Q2lrbDlmOHVfd1cxdEp4STdsS2t5QjlvdEcwOGcyQkdnbHhtQ2czTjlkdDZ1VHNmTlplZFBlTHZkWk9YSlJsMTRwcVhTazNrbVhwV2l3TG1YVzBON2cwRVd5djRzbG9MRVFQRmJDOVg2bURYcURRUmJaYUxkVzdydkM?oc=5"
+        },
+        {
+          "title": "CoinGecko: Worldcoin price and data",
+          "url": "https://www.coingecko.com/en/coins/worldcoin-wld"
+        }
+      ]
+    },
+    {
       "id": "venice-token",
       "symbol": "VVV",
       "name": "Venice Token",
-      "move": "Up 10.6% in 24h and up 32.1% this week, at about $30.83 (up 55% over 30 days)",
-      "why": "Recent coverage: “VVV at $31.03 Crosses an Arithmetic Price Level in the Latest Snapshot” (CoinMarketCap). That is 10.7 points better than bitcoin (−0.1%), so something specific to this coin is likely driving it.",
-      "meaning": "It is 11% below its all-time high of $34.53 and has a market value of about $1.5 billion. Moves this big in a day are often partly reversed, so expect large swings either way.",
+      "move": "Up 7.4% in 24h and up 33.1% this week, at about $31.15 (up 60% over 30 days)",
+      "why": "Recent coverage: “VVV at $31.03 Crosses an Arithmetic Price Level in the Latest Snapshot” (CoinMarketCap). That is 9.7 points better than bitcoin (−2.3%), so something specific to this coin is likely driving it.",
+      "meaning": "It is 10% below its all-time high of $34.53 and has a market value of about $1.6 billion. The uptrend over the past month is the bigger picture to keep in mind.",
       "outlook": {
         "lean": "unclear",
         "confidence": "low",
         "horizon": "next few days",
         "bullCase": "Breaking above the 24-hour high of about $32.53 would show buyers in control; the next reference is about $34.53, where it traded at its record.",
-        "bearCase": "Falling below the 24-hour low of about $27.95 would point to more selling; about $23.33, where it traded a week ago, is the next reference.",
-        "watch": "Whether it holds between $27.95 and $32.53, trading volume, and bitcoin's direction."
+        "bearCase": "Falling below the 24-hour low of about $28.36 would point to more selling; about $23.40, where it traded a week ago, is the next reference.",
+        "watch": "Whether it holds between $28.36 and $32.53, trading volume, and bitcoin's direction."
       },
       "sources": [
         {
@@ -176,36 +270,36 @@
       ]
     },
     {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "move": "Up 10.2% in 24h and up 20.5% this week, at about $0.1140 (up 54% over 30 days)",
-      "why": "Recent coverage: “Algorand rose 4.04% in one hour to $0.1133 on B...” (Pluang); “Key facts: Algorand plans ML-DSA accounts; consensus research has indicative 2027 target” (TradingView); “Datos clave: Algorand planea incorporar cuentas ML-DSA y apunta a 2027 como fecha indicativa para la investigación sobre su consenso” (TradingView). That is 10.3 points better than bitcoin (−0.1%), so something specific to this coin is likely driving it.",
-      "meaning": "It is 97% below its all-time high of $3.56 and has a market value of about $1.0 billion. Moves this big in a day are often partly reversed, so expect large swings either way.",
+      "id": "morpho",
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "move": "Up 0.5% in 24h and up 29.6% this week, at about $1.70 (up 15% over 30 days)",
+      "why": "Recent coverage: “1 MORPHO to XRP - Morpho to Ripple Live Exchange Rate” (Bleap); “Morpho rose 34.6% in 24 hours, the largest gain in a Dec. 20 Binance spot-market update.” (Pluang); “MORPHO Posts a +11.64% Move With Turnover at 2.49x Median in CMC Data” (CoinMarketCap). That is 2.8 points better than bitcoin (−2.3%), so something specific to this coin is likely driving it.",
+      "meaning": "It is 59% below its all-time high of $4.17 and has a market value of about $1.2 billion. Price action has been fairly contained for a crypto asset.",
       "outlook": {
         "lean": "unclear",
         "confidence": "low",
         "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $0.1132 would show buyers in control; the next reference is about $3.56, where it traded at its record.",
-        "bearCase": "Falling below the 24-hour low of about $0.1028 would point to more selling; about $0.0946, where it traded a week ago, is the next reference.",
-        "watch": "Whether it holds between $0.1028 and $0.1132, trading volume, and bitcoin's direction."
+        "bullCase": "Breaking above the 24-hour high of about $1.80 would show buyers in control; the next reference is about $4.17, where it traded at its record.",
+        "bearCase": "Falling below the 24-hour low of about $1.70 would point to more selling; about $1.48, where it traded a month ago, is the next reference.",
+        "watch": "Whether it holds between $1.70 and $1.80, trading volume, and bitcoin's direction."
       },
       "sources": [
         {
-          "title": "Pluang: Algorand rose 4.04% in one hour to $0.1133 on B...",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlB0ckUzbC1uSzBGLTB1cGJWb3M4V3B2a2xXb0VRYW1mUGp0bldhVGpWMzY2dEo0SldaRU85LUJ3QUcyN0o2YlVvSnlzRkNKdDBjaW9WbDNqbG1fUEE1cVg4TnBnRVpfTF96Q0pFcFl4TmNlUXVMWXJjbzVyemFnX1M3LTJVS1dWcDF3N0Vn?oc=5"
+          "title": "Bleap: 1 MORPHO to XRP - Morpho to Ripple Live Exchange Rate",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0VVcxUDFwa2Noa1RHeU1yZHZ6SFNRTWlqYzI2al9qcDJJZE8wMVNPcmpMZmlCYzZtanNwSnRtRlNENFp1dEdXSDFqTThRMlRtWWN1Z2tZQVVieUszTGc?oc=5"
         },
         {
-          "title": "TradingView: Key facts: Algorand plans ML-DSA accounts; consensus research has indicative…",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT2N5VDRHU3RsdnJhd1pEOUZkTWxkOXFCNThscEhZYkNvbnYtZXBwcFg2NzZ6cVMxanNfSkF6MTZva2lzLUt4eEZOVlBodGo0Rm93NVEydWczdEVjQ01pRFB6RjNoWkg2dkxUZVJwNW9VVm45TDc5VERmZzU0OExjQmhMRjh4Z3cwN0RkOW1Tay1MUVhSanRjb19XWGhod1Noa2xWYm5WMlN6RlZaTkh6QTBSS3Y0dVpOWUE0UHc2Y1l1emlZM3M4X0cwN2dLem9yLVNmQ0NVeGxid0NpMEpJYUxR?oc=5"
+          "title": "Pluang: Morpho rose 34.6% in 24 hours, the largest gain in a Dec. 20 Binance…",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHp5QmdxT3F6bThMQVc5cG9NeGxKeWpFMTNJRDZsYklMQVhPdTQ4UkJhZ2FQOUE3S0M4SGw4UUlEUGhQOVdnNTgwbDItRFAwNkwyaUtOMHlTWFBIYzFmbXROV2FUTUFiYV9NQzhrVTBwTm15TEVRY0hVZEFFbnduLUhOWDROdUZ0TXBmUmMtQ2tadw?oc=5"
         },
         {
-          "title": "TradingView: Datos clave: Algorand planea incorporar cuentas ML-DSA y apunta a 2027 como…",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40RnVtNXdkc0JzekxJbmV3UXpFMUd1OW1JZnJ6aVpsX29JeHQxV2JYM3RLRW1wWTc2RFhvZmh4TjlTeWVISW93VXJBd292aHBBRmNSWDBxdXdJRTRKRUY4eFU3bFlmMXBMbjdqLVNn?oc=5"
+          "title": "CoinMarketCap: MORPHO Posts a +11.64% Move With Turnover at 2.49x Median in CMC Data",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNE1QeWt5QjZiakVIWkd1SThoeEJWVkpuS29rRW91QTUwNmxBR1NJS1hoaUdBTDFNMVN1eE5ZUklydTlYWTRGX0FpbTN5S2tRVzNCVTdFYkl0TVk2MXduN19oa25JeUJEOWNaZ0x4Yi0?oc=5"
         },
         {
-          "title": "CoinGecko: Algorand price and data",
-          "url": "https://www.coingecko.com/en/coins/algorand"
+          "title": "CoinGecko: Morpho price and data",
+          "url": "https://www.coingecko.com/en/coins/morpho"
         }
       ]
     },
@@ -213,15 +307,15 @@
       "id": "pieverse",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
-      "move": "Up 8.9% in 24h and down 17.1% this week, at about $3.97 (up 49% over 30 days)",
-      "why": "Recent coverage: “Pieverse fell 12.06% to $3.62, the steepest dec...” (Pluang); “Pieverse Falls 12.06% to Lead Decliners in 89-Crypto Market Snapshot” (TOKENPOST). That is 8.9 points better than bitcoin (−0.1%), so something specific to this coin is likely driving it.",
-      "meaning": "It is 26% below its all-time high of $5.33 and has a market value of about $1.1 billion. The uptrend over the past month is the bigger picture to keep in mind.",
+      "move": "Up 6.3% in 24h and down 21.0% this week, at about $3.86 (up 33% over 30 days)",
+      "why": "Recent coverage: “Pieverse fell 12.06% to $3.62, the steepest dec...” (Pluang); “Pieverse Falls 12.06% to Lead Decliners in 89-Crypto Market Snapshot” (TOKENPOST). That is 8.6 points better than bitcoin (−2.3%), so something specific to this coin is likely driving it.",
+      "meaning": "It is 28% below its all-time high of $5.33 and has a market value of about $1.1 billion. The uptrend over the past month is the bigger picture to keep in mind.",
       "outlook": {
         "lean": "unclear",
         "confidence": "low",
         "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $4.04 would show buyers in control; the next reference is about $4.79, where it traded a week ago.",
-        "bearCase": "Falling below the 24-hour low of about $3.50 would point to more selling; about $2.66, where it traded a month ago, is the next reference.",
+        "bullCase": "Breaking above the 24-hour high of about $4.04 would show buyers in control; the next reference is about $4.88, where it traded a week ago.",
+        "bearCase": "Falling below the 24-hour low of about $3.50 would point to more selling; about $2.90, where it traded a month ago, is the next reference.",
         "watch": "Whether it holds between $3.50 and $4.04, trading volume, and bitcoin's direction."
       },
       "sources": [
@@ -238,108 +332,6 @@
           "url": "https://www.coingecko.com/en/coins/pieverse"
         }
       ]
-    },
-    {
-      "id": "ondo-finance",
-      "symbol": "ONDO",
-      "name": "Ondo",
-      "move": "Down 8.2% in 24h and down 6.5% this week, at about $0.2017 (down 28% over 30 days)",
-      "why": "Recent coverage: “Ondo Finance Falls 7.34% in Four Hours to $0.2021” (www.tokenpost.com); “Court Order Keeps Ian De Bode as Ondo Finance Acting CEO” (WEEX); “ONDO slides as downward price momentum persists” (Traders Union). That is 8.2 points worse than bitcoin (−0.1%), so something specific to this coin is likely driving it.",
-      "meaning": "It is 91% below its all-time high of $2.14 and has a market value of about $981 million. The downtrend over the past month is the bigger picture to keep in mind.",
-      "outlook": {
-        "lean": "unclear",
-        "confidence": "low",
-        "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $0.2239 would show buyers in control; the next reference is about $0.2156, where it traded a week ago.",
-        "bearCase": "Falling below the 24-hour low of about $0.1984 would point to more selling.",
-        "watch": "Whether it holds between $0.1984 and $0.2239, trading volume, and bitcoin's direction."
-      },
-      "sources": [
-        {
-          "title": "www.tokenpost.com: Ondo Finance Falls 7.34% in Four Hours to $0.2021",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOGxlRERqM0dxQm5acmdVSG5lNUx1ajFZYnJEdzR1NERSbWZtOXpITy1OU1NXb0ZsbzBWT0F6SEVFd25Uald6akM0dzhKdU5mb1lfVHRRU1g4dw?oc=5"
-        },
-        {
-          "title": "WEEX: Court Order Keeps Ian De Bode as Ondo Finance Acting CEO",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFZBZHlHNnR3VWlrQ3JHT2t3bzU3Q3dRcFZHSzAyYkJYT2dicEg2b0paYUNxUzdmMkp3X2YtczNaRGNHTEctNHJjdDZPUHhaamVQUkZRRGRNYmh6SmNlQ2FqVUdkTXh4b0x0OUt4bC1GOHlORFhmYVRacnNzek1DaElvMUxjSVpzaUtqY2FMQTBOcUxZWnBDR2FrbUNyRl9ZYTQtTXZXclZTVURJbGxGNk5jRWdUSkZ1NHc?oc=5"
-        },
-        {
-          "title": "Traders Union: ONDO slides as downward price momentum persists",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0FMZFR2dHE5U2FxdVl0YmNDWEhQODZYQ2tKUkZjeE5obEp0WFJnaWxoSzZfTXJ1SFNrTUtmelVUTlk0T2E2VzRaLXlIY1B5bmlwNDBnNVZ5SW9QUk04azJ2MUZEQVRCT0pjT2M5eUxESlBHVzgzYi13QUdMSXdoQ0VINGJOZDZ5WGNvVmhReEpSNVhaSkVqRndFTWM?oc=5"
-        },
-        {
-          "title": "CoinGecko: Ondo price and data",
-          "url": "https://www.coingecko.com/en/coins/ondo-finance"
-        }
-      ]
-    },
-    {
-      "id": "morpho",
-      "symbol": "MORPHO",
-      "name": "Morpho",
-      "move": "Up 0.4% in 24h and up 32.8% this week, at about $1.73 (up 15% over 30 days)",
-      "why": "Recent coverage: “Morpho rose 34.6% in 24 hours, the largest gain in a Dec. 20 Binance spot-market update.” (Pluang); “MORPHO Posts a +11.64% Move With Turnover at 2.49x Median in CMC Data” (CoinMarketCap); “0.5 USDC to MORPHO - USD Coin to Morpho Live Exchange Rate” (Bleap). Bitcoin moved −0.1% over the same 24 hours, so this looks like a market-wide move rather than coin-specific news.",
-      "meaning": "It is 59% below its all-time high of $4.17 and has a market value of about $1.2 billion. The uptrend over the past month is the bigger picture to keep in mind.",
-      "outlook": {
-        "lean": "unclear",
-        "confidence": "low",
-        "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $1.80 would show buyers in control; the next reference is about $4.17, where it traded at its record.",
-        "bearCase": "Falling below the 24-hour low of about $1.69 would point to more selling; about $1.50, where it traded a month ago, is the next reference.",
-        "watch": "Whether it holds between $1.69 and $1.80, trading volume, and bitcoin's direction."
-      },
-      "sources": [
-        {
-          "title": "Pluang: Morpho rose 34.6% in 24 hours, the largest gain in a Dec. 20 Binance…",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHp5QmdxT3F6bThMQVc5cG9NeGxKeWpFMTNJRDZsYklMQVhPdTQ4UkJhZ2FQOUE3S0M4SGw4UUlEUGhQOVdnNTgwbDItRFAwNkwyaUtOMHlTWFBIYzFmbXROV2FUTUFiYV9NQzhrVTBwTm15TEVRY0hVZEFFbnduLUhOWDROdUZ0TXBmUmMtQ2tadw?oc=5"
-        },
-        {
-          "title": "CoinMarketCap: MORPHO Posts a +11.64% Move With Turnover at 2.49x Median in CMC Data",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNE1QeWt5QjZiakVIWkd1SThoeEJWVkpuS29rRW91QTUwNmxBR1NJS1hoaUdBTDFNMVN1eE5ZUklydTlYWTRGX0FpbTN5S2tRVzNCVTdFYkl0TVk2MXduN19oa25JeUJEOWNaZ0x4Yi0?oc=5"
-        },
-        {
-          "title": "Bleap: 0.5 USDC to MORPHO - USD Coin to Morpho Live Exchange Rate",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42THB3MnZXWmZCZi1tNjJnNTdUdDVhQ201eUxhTVlDSkE5M0dDZ2MzdjM1dUwyVnJ4V0F3ejNhOVhLemwzb21tY01WeFJLTGdKYXhwbmRXc1NCd0ZabVFrZEhNNE84LVpJUUVpb1pB?oc=5"
-        },
-        {
-          "title": "CoinGecko: Morpho price and data",
-          "url": "https://www.coingecko.com/en/coins/morpho"
-        }
-      ]
-    },
-    {
-      "id": "ethena",
-      "symbol": "ENA",
-      "name": "Ethena",
-      "move": "Up 0.6% in 24h and up 28.4% this week, at about $0.1268 (up 30% over 30 days)",
-      "why": "Recent coverage: “ENA at $0.13 Crosses an Arithmetic Price Level in the Latest Snapshot” (CoinMarketCap); “Boomer Opens $1.49 Million ENA Short, Ranks Third on Hyperliquid” (www.tokenpost.com); “Ethena (ENA) Price Rises 37% in a Week as Market Capitalization Reaches $1.8 Billion” (Hokanews). Bitcoin moved −0.1% over the same 24 hours, so this looks like a market-wide move rather than coin-specific news.",
-      "meaning": "It is 92% below its all-time high of $1.52 and has a market value of about $1.7 billion. The uptrend over the past month is the bigger picture to keep in mind.",
-      "outlook": {
-        "lean": "unclear",
-        "confidence": "low",
-        "horizon": "next few days",
-        "bullCase": "Breaking above the 24-hour high of about $0.1387 would show buyers in control; the next reference is about $1.52, where it traded at its record.",
-        "bearCase": "Falling below the 24-hour low of about $0.1248 would point to more selling; about $0.0987, where it traded a week ago, is the next reference.",
-        "watch": "Whether it holds between $0.1248 and $0.1387, trading volume, and bitcoin's direction."
-      },
-      "sources": [
-        {
-          "title": "CoinMarketCap: ENA at $0.13 Crosses an Arithmetic Price Level in the Latest Snapshot",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jWjZJVlY4RzVyWHBVR3ZsYTRESy1rWjNPb2ZNcDNoOXMtYjY0T3NOZ0RXZzBhNFVwWmNDdTdHMTlycFF0S25HVTVfTlJUdTQxdXB5anRxZnZLMVJFZ3NJdmRwREdNRUZPRlZ0MjZtZXc?oc=5"
-        },
-        {
-          "title": "www.tokenpost.com: Boomer Opens $1.49 Million ENA Short, Ranks Third on Hyperliquid",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56QVVOUkRBbTE0TUpVMWdrT3hyRklaTUtQMVVkMXZndzI3M0loUGUyVDdLN3VYNmdlSGZveHg2M29QaDhQeHoxQktDUTdGNEN6TlVwaE00MWhzdw?oc=5"
-        },
-        {
-          "title": "Hokanews: Ethena (ENA) Price Rises 37% in a Week as Market Capitalization Reaches $1.8…",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1VnZxNDZnLW83Y2RiUmluNGo4NEk0cTJyYWUyTlB5NUNFVzQ1OXI5QXRyZ1hyS3Zma0VZT3ZzVWx2T3lydEV2YmNRa25NbGMwOHlKUW94d3phWmNyYXdJZXkyZ29ESzZ1bnFnRTczZDV2STlwSnV3QXhZX2xPZEk?oc=5"
-        },
-        {
-          "title": "CoinGecko: Ethena price and data",
-          "url": "https://www.coingecko.com/en/coins/ethena"
-        }
-      ]
     }
   ],
   "stocks": [
@@ -347,7 +339,7 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "move": "Up 1.46% (105 points) at the last close, at about 7,301; 6.9% below its 52-week high",
-      "why": "Recent coverage: “'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness” (Yahoo Finance); “Worried About More Market Sell-Offs? Here Are 2 Stocks to Own Before the Start of 2027.” (Yahoo Finance); “Did Johnson & Johnson Beat the S&P 500 Over a Decade? $1,000 From 2016 Is Worth Less Than $3,000 Today” (Yahoo Finance).",
+      "why": "Recent coverage: “$1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the Stock Is Still More Than 65% Below Its 2006 High” (Yahoo Finance); “Stock Futures Begin Trading After Best Market Rally Since April 2025” (Yahoo Finance); “Larry Fink’s Father Owned a Shoe Store and His Mother Taught English. Their Savings Were ‘an Order of Magnitude Bigger’ Than Their Pay Suggested. A 65-Year-Old Who Retired With $600,000 in 1990 and Stayed in Stocks Still Had More Than $2 Million at 88” (Yahoo Finance).",
       "meaning": "Over the past month it is down about 0.3%, and down about 2% over six months. Its 52-week range is 6,317 to 7,845.",
       "outlook": {
         "lean": "sideways",
@@ -359,16 +351,16 @@
       },
       "sources": [
         {
-          "title": "Yahoo Finance: 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally…",
-          "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss"
+          "title": "Yahoo Finance: $1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the…",
+          "url": "https://247wallst.com/investing/2026/12/20/1000-in-citigroup-from-five-years-ago-is-worth-more-than-2100-but-the-stock-is-still-more-than-65-below-its-2006-high/?.tsrc=rss"
         },
         {
-          "title": "Yahoo Finance: Worried About More Market Sell-Offs? Here Are 2 Stocks to Own Before the…",
-          "url": "https://www.fool.com/investing/2026/12/20/worried-about-more-market-sell-offs-here-are-2-stocks-to-own-before-the-start-of-2027/?.tsrc=rss"
+          "title": "Yahoo Finance: Stock Futures Begin Trading After Best Market Rally Since April 2025",
+          "url": "https://finance.yahoo.com/m/72495b0c-d407-3c01-b5c9-322209f02842/stock-futures-begin-trading.html?.tsrc=rss"
         },
         {
-          "title": "Yahoo Finance: Did Johnson & Johnson Beat the S&P 500 Over a Decade? $1,000 From 2016 Is…",
-          "url": "https://247wallst.com/investing/2026/12/20/did-johnson-johnson-beat-the-sp-500-over-a-decade-1000-from-2016-is-worth-less-than-3000-today/?.tsrc=rss"
+          "title": "Yahoo Finance: Larry Fink’s Father Owned a Shoe Store and His Mother Taught English. Their…",
+          "url": "https://247wallst.com/investing/2026/12/20/larry-finks-father-owned-a-shoe-store-and-his-mother-taught-english-their-savings-were-an-order-of-magnitude-bigger-than-their-pay-suggested-a-65-year-old-who-retired-with-600000-in-1990-and/?.tsrc=rss"
         },
         {
           "title": "Yahoo Finance: ^GSPC quote",
@@ -380,7 +372,7 @@
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
       "move": "Up 1.92% (468 points) at the last close, at about 24,888; 10.2% below its 52-week high",
-      "why": "Recent coverage: “'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness” (Yahoo Finance); “A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market” (Yahoo Finance); “Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys” (Yahoo Finance).",
+      "why": "Recent coverage: “Stock Futures Begin Trading After Best Market Rally Since April 2025” (Yahoo Finance); “Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus” (Yahoo Finance); “Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week” (Yahoo Finance).",
       "meaning": "Over the past month it is up about 1.9%, and down about 5% over six months. Its 52-week range is 20,690 to 27,723.",
       "outlook": {
         "lean": "sideways",
@@ -392,16 +384,16 @@
       },
       "sources": [
         {
-          "title": "Yahoo Finance: 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally…",
-          "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss"
+          "title": "Yahoo Finance: Stock Futures Begin Trading After Best Market Rally Since April 2025",
+          "url": "https://finance.yahoo.com/m/72495b0c-d407-3c01-b5c9-322209f02842/stock-futures-begin-trading.html?.tsrc=rss"
         },
         {
-          "title": "Yahoo Finance: A Damning New Inflation Report Spells Disaster for President Donald Trump's…",
-          "url": "https://www.fool.com/investing/2026/12/20/damning-new-inflation-report-spells-disaster-for-donald-trump-economy-and-wall-street-ai-fueled-stock-market/?.tsrc=rss"
+          "title": "Yahoo Finance: Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And…",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html?.tsrc=rss"
         },
         {
-          "title": "Yahoo Finance: Dow Jones Futures Due After Market's Best 3 Days Since April 2025;…",
-          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss"
+          "title": "Yahoo Finance: Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
+          "url": "https://finance.yahoo.com/m/fc88dff7-0d97-3b03-b58f-263b9961c0e4/anthropic%E2%80%99s-nasdaq-100.html?.tsrc=rss"
         },
         {
           "title": "Yahoo Finance: ^IXIC quote",
@@ -413,7 +405,7 @@
       "symbol": "^GSPTSE",
       "name": "S&P/TSX Composite",
       "move": "Up 0.72% (249 points) at the last close, at about 34,779; 6.2% below its 52-week high",
-      "why": "Recent coverage: “Canadian Imperial Bank (TSX:CM) Connects Efficiency Targets With Dividend Progress” (Kalkine Media); “Enbridge (TSX:ENB) Pipeline Network Draws Attention Amid Energy Supply Concerns” (Kalkine Media); “Avino Silver & Gold Mines Ltd. (ASM) stock price, news, quote and history” (Yahoo Finance Australia).",
+      "why": "Recent coverage: “S&P 500 Futures Rise 1.53% to 7,372 as the AI Rebound Lifts Wall Street: What to Expect Before PCE Inflation and the Christmas Week” (BBN Times); “Xanadu Quantum Technologies Limited (XNDU) Stock Price, News, Quote & History” (Yahoo! Finance Canada); “Suncor Energy stock: 0.66 CAD dividend payable December 24” (AD HOC NEWS).",
       "meaning": "Over the past month it is up about 2.2%, and down about 1% over six months. Its 52-week range is 31,146 to 37,069.",
       "outlook": {
         "lean": "unclear",
@@ -425,16 +417,16 @@
       },
       "sources": [
         {
-          "title": "Kalkine Media: Canadian Imperial Bank (TSX:CM) Connects Efficiency Targets With Dividend…",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSHZrUXlkRFVnTkJIckNLSU9ieV9SRWxpdXY5d282cVVTZ1RoX0IzQzJmajNEaUt4STdXeU5yM2FrVDZZSzdJa3lWcDgtOEdaeEJKOTV2a2l3Mkczd2ZoQTU1aFVTSmhnYlptQnQzaDUyTzd3MlJrbC01SFp1TFVoRDFONFBtbTJnT0puUGg2bTY0Q3NfTlhaQ2o5dzJCaU9HLXUtQnA2Z1FQalZsMV8tSjRoMDlSeFpxVmFPcjB4WHNrUQ?oc=5"
+          "title": "BBN Times: S&P 500 Futures Rise 1.53% to 7,372 as the AI Rebound Lifts Wall Street:…",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd3FSNFF6R2I1djlnSUlBcGJ3N0ZscWZuVVcyaGNjMjZjVFczaXZMb0xlZ2RCaUhuYkN6TWVrUXFlcG05WUtqZ2JyUVhYOVRNVDRYZUY5VThGUEtSdzZMc0NpVFEyY2lvcEYxdDkzbHBTenBsUFRNSHJBbUk1ZVZ6bi1YakNjWi1yQlluZHRjdTRpeWw1UVBFNE5sWERDWTJWU05YTFBwWHVEVWxzUmRLZHpOTG5DSXItV3NnRXE5Q185MnBIZ2dibV8yTHl5RVFVbE1GUFZfUThBQ0poSTJQLUpMbk1EMXZ5T1JkbWt1enM2T3hhUUk4?oc=5"
         },
         {
-          "title": "Kalkine Media: Enbridge (TSX:ENB) Pipeline Network Draws Attention Amid Energy Supply Concerns",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1NkT2lKcGphelkwblE4VjhLd1NHb3VoV0xBMVZ2YWFsVmhCbjJnemVqM0dQS0FFWXlLdUg5RlpXYkM2ZG0yNFU2THlkbUkwNGFQWTVLS2UzZW81dWdvTm9heHRVaXhTS2J4cVNiU1JiQTV6ekduc0NlT3RVMUJrQ2FCdkJjTzlaM3lnMGh3U29CZ2VVRlQ0OXRNbjVJYnVOMXVyNDRCUFpvX3JmWUNRek5rS3FUNTFaanc?oc=5"
+          "title": "Yahoo! Finance Canada: Xanadu Quantum Technologies Limited (XNDU) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81cTR4ekFyazV0TDNNa3BKUFBTVUdWeEtXT3B5SXlHNGw4VnFMQXBfMlg5WVBNRkRJcHdEN2hBNGh0VlJ3WlRrUVVia0JKZHRTWWc?oc=5"
         },
         {
-          "title": "Yahoo Finance Australia: Avino Silver & Gold Mines Ltd. (ASM) stock price, news, quote and history",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yWXE2OWFOd3Z3WDNfRVhrQk9wMGtiVDBKZTFfRDZkZ053eHZDSWhDSnBxRjBFYU1RaTl4Wkw2NFZuNmxZcjNWS3lGWHpoNGVk?oc=5"
+          "title": "AD HOC NEWS: Suncor Energy stock: 0.66 CAD dividend payable December 24",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaFdjb0NKQ1lfSW8wWU9sVE1DVENYZkNJcWNJZ0t1N25hSUk1VWlmS090T1JLdS16T0NvNTl0ZUlua25WazFlX0ZSa0lLVXUzTmdGOTBkeF9MNHNUV3lsWTlzTjNNbHVUM1ZWSUF2X0wxNXA0RXY4ZEhKRUVvVng1ck5BWWpFQUU2M2xmR2VlSFYwakFiSGNNNloxOEtvWHh0UTNUNk9KS2ZxZWNJOGJuTmxsT0dJS0lvWkVBRA?oc=5"
         },
         {
           "title": "Yahoo Finance: ^GSPTSE quote",
@@ -479,7 +471,7 @@
       "symbol": "ENB.TO",
       "name": "Enbridge Inc.",
       "move": "Up 2.81% at the last close, at about C$68.53; 15.0% below its 52-week high",
-      "why": "Recent coverage: “ENB Rejected at $49.28 Resistance, $45.12 Support Next” (Stock Traders Daily).",
+      "why": "No specific headlines turned up in our news feeds over the past day; the move may simply reflect the broader market.",
       "meaning": "Over the past month it is up about 3.8%, and down about 11% over six months. Its 52-week range is C$62.42 to C$80.65.",
       "outlook": {
         "lean": "unclear",
@@ -491,10 +483,6 @@
       },
       "sources": [
         {
-          "title": "Stock Traders Daily: ENB Rejected at $49.28 Resistance, $45.12 Support Next",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa29BT1l3eTV0bTdBTDVzSTJqUGN0ZTgwMXRkUGwzRkJsZnBPUjdqYlMtckpHeVZQcHpGRVVmc3o4VjdKMWV2SXRCREIyQl94QnQweG9CZEF2c1RIZkFoRzhkbFQwdVVSdXVPUlgtWlVfd2ZqRDJvNDN2ZU1jSVBselRRdUEzYVNzRnIzZmRMamcwNVBGbkNvamd1NmhMazBnVWFNNk5kaVUwaE9UMi1QTzVha0NzVG9lRVliXzRJX3E?oc=5"
-        },
-        {
           "title": "Yahoo Finance: ENB.TO quote",
           "url": "https://finance.yahoo.com/quote/ENB.TO"
         }
@@ -504,7 +492,7 @@
       "symbol": "CNQ.TO",
       "name": "Canadian Natural Resources Limited",
       "move": "Up 2.25% at the last close, at about C$64.10; 18.4% below its 52-week high",
-      "why": "Recent coverage: “CNQ Jan 2027 43.000 call (CNQ270129C00043000) Interactive Stock Chart - Yahoo Finance” (Yahoo! Finance Canada).",
+      "why": "Recent coverage: “(CNQ) Technical Patterns and Signals (CNQ:CA)” (Stock Traders Daily); “CNQ Dec 2026 39.000 put (CNQ261224P00039000) Interactive Stock Chart - Yahoo Finance” (Yahoo! Finance Canada); “CNQ Jan 2029 75.000 put (CNQ290119P00075000) Seasonal Returns Chart - Yahoo Finance” (Yahoo! Finance Canada).",
       "meaning": "Over the past month it is up about 0.0%, and up about 11% over six months. Its 52-week range is C$41.68 to C$78.60.",
       "outlook": {
         "lean": "sideways",
@@ -516,8 +504,16 @@
       },
       "sources": [
         {
-          "title": "Yahoo! Finance Canada: CNQ Jan 2027 43.000 call (CNQ270129C00043000) Interactive Stock Chart -…",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qS05YRDZzTVhsWGFPVnF1RFZUcmgyNjZ5cGxqQXRCaHpUZEhLSnpYUGZQRGtnUk93UzlzVmg3bjBhaHV0Ulk4MldmeVNKV3A0ZXlJcEZoZ2tnVDAtWWZwejM0SmJ0Z0dZVm5GVg?oc=5"
+          "title": "Stock Traders Daily: (CNQ) Technical Patterns and Signals (CNQ:CA)",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1oyejk0Sk1mZHBzYUtfTnBDWXlzVFFFRXFiZFNMOWJYc1ZRWG9CSExSeVNScnRWTzNfZHRydm9KSFQ1OGNPN1NnQXFfYjBKLXdpWU9KdEIxWG10REFLcEdfSWx5bl9KZkpqRFBTU3BfYkstOGlpUVF1VFQ3XzVWNnBTcWNIVl9VTEdmc0VyaFAzRUc1YXNn?oc=5"
+        },
+        {
+          "title": "Yahoo! Finance Canada: CNQ Dec 2026 39.000 put (CNQ261224P00039000) Interactive Stock Chart - Yahoo…",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrdWdDbEktdUk4UGQwWHhyX2w2bVIwUTdONm5jY25fQWFfb3UxVlNGcDBJVjlxdU02V1RxM2EyVzV0ckRqUEtmRW1OaUJxaVRZYnY4SWZReGpaa1hHbks3b19YUEszcTFQSzUyWQ?oc=5"
+        },
+        {
+          "title": "Yahoo! Finance Canada: CNQ Jan 2029 75.000 put (CNQ290119P00075000) Seasonal Returns Chart - Yahoo…",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EZTB0emhfSjc3X0RVa3VwMVpHOFo3TkpaSUo5dXczZ3VxRW1mMTBQeDVzZ3FIOGY3Snk2cFNTcXA2T0VIX0xkbmlSTnFSSHZXaDNwZ2xCZXNyaFVaY3FmV3pZdjFtSkxac1FfVk9oRWtic201?oc=5"
         },
         {
           "title": "Yahoo Finance: CNQ.TO quote",
@@ -529,7 +525,7 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "move": "Up 4.60% at the last close, at about $393.33; 21.1% below its 52-week high",
-      "why": "Recent coverage: “Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys” (Yahoo Finance); “SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill” (Yahoo Finance); “SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.” (Yahoo Finance).",
+      "why": "Recent coverage: “‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet — Investors Who Ignored Him Are Up 647%” (Yahoo Finance); “Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys” (Yahoo Finance); “SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill” (Yahoo Finance).",
       "meaning": "Over the past month it is up about 2.5%, and down about 3% over six months. Its 52-week range is $297.38 to $498.83.",
       "outlook": {
         "lean": "unclear",
@@ -541,16 +537,16 @@
       },
       "sources": [
         {
+          "title": "Yahoo Finance: ‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own…",
+          "url": "https://www.barchart.com/story/news/9371755/tesla-stock-price-is-too-high-imo-elon-musk-wiped-14-billion-off-his-own-company-with-one-tweet-investors-who-ignored-him-are-up-647?.tsrc=rss"
+        },
+        {
           "title": "Yahoo Finance: Dow Jones Futures Due After Market's Best 3 Days Since April 2025;…",
           "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss"
         },
         {
           "title": "Yahoo Finance: SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary…",
           "url": "https://www.tikr.com/blog/spacex-tesla-merger-has-a-strong-likelihood-of-returning-in-2027-per-gary-black-spacex-holders-would-foot-the-bill?ref=yahoofinance&tlnk=yf-261220-vjh5fwhr&.tsrc=rss"
-        },
-        {
-          "title": "Yahoo Finance: SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for…",
-          "url": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/?.tsrc=rss"
         },
         {
           "title": "Yahoo Finance: TSLA quote",
@@ -583,7 +579,7 @@
         },
         {
           "title": "Yahoo Finance: Microsoft and National Grid at odds over UK data centre rules",
-          "url": "https://uk.finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html?.tsrc=rss"
+          "url": "https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?.tsrc=rss"
         },
         {
           "title": "Yahoo Finance: MSFT quote",
@@ -595,7 +591,7 @@
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "move": "Up 2.75% at the last close, at about $337.76; 6.4% below its 52-week high",
-      "why": "Recent coverage: “Own one of these iPhones? Claim your share of Apple's $250M” (Yahoo Finance); “Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do” (Yahoo Finance); “Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031” (Yahoo Finance).",
+      "why": "Recent coverage: “Own one of these iPhones? Claim your share of Apple's $250M” (Yahoo Finance); “Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do” (Yahoo Finance).",
       "meaning": "Over the past month it is down about 4.2%, and up about 14% over six months. Its 52-week range is $243.42 to $360.83.",
       "outlook": {
         "lean": "unclear",
@@ -615,10 +611,6 @@
           "url": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss"
         },
         {
-          "title": "Yahoo Finance: Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in…",
-          "url": "https://www.fool.com/investing/2026/12/19/prediction-usd10-000-invested-in-apple-stock-today-will-be-worth-this-much-in-2031/?.tsrc=rss"
-        },
-        {
           "title": "Yahoo Finance: AAPL quote",
           "url": "https://finance.yahoo.com/quote/AAPL"
         }
@@ -628,7 +620,7 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "move": "Up 2.50% at the last close, at about $141.22; 42.0% below its 52-week high",
-      "why": "Recent coverage: “History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)” (Yahoo Finance).",
+      "why": "Recent coverage: “Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs” (Yahoo Finance); “3 Things That Will Determine What Happens to Nvidia Stock in 2027” (Yahoo Finance); “Lutnick Faces Fresh Republican Criticism Over Nvidia Chips” (Yahoo Finance).",
       "meaning": "Over the past month it is down about 6.5%, and down about 32% over six months. Its 52-week range is $118.25 to $243.37.",
       "outlook": {
         "lean": "unclear",
@@ -640,8 +632,16 @@
       },
       "sources": [
         {
-          "title": "Yahoo Finance: History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This…",
-          "url": "https://www.fool.com/investing/2026/12/20/history-says-nvidia-s-stock-will-be-worth-over-usd10-trillion-in-2027-if-this-one-thing-happens-it-s-worth-less-than-usd3-trillion-now/?.tsrc=rss"
+          "title": "Yahoo Finance: Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss"
+        },
+        {
+          "title": "Yahoo Finance: 3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+          "url": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss"
+        },
+        {
+          "title": "Yahoo Finance: Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+          "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss"
         },
         {
           "title": "Yahoo Finance: NVDA quote",
@@ -654,11 +654,15 @@
     {
       "name": "Starknet",
       "symbol": "STRK",
-      "what": "Starknet (STRK) is ranked #101 by market value (about $425,955,784) and is one of the most-searched coins on CoinGecko right now.",
-      "why": "Recent coverage: “Starknet soars around 12.5% amid sustained bullish trend and technical strength” (Traders Union).",
+      "what": "Starknet (STRK) is ranked #101 by market value (about $427,090,946) and is one of the most-searched coins on CoinGecko right now.",
+      "why": "Recent coverage: “Starknet (STRK) Price Jumps 35% in a Week as Most Top Coins Fall” (Cryptonews.net); “Starknet soars around 12.5% amid sustained bullish trend and technical strength” (Traders Union).",
       "risk": "high",
-      "redFlags": "Smaller than the top 100, so liquidity is thinner; a 17% move in a day shows extreme volatility; check who holds the supply and upcoming token unlocks before trusting the price.",
+      "redFlags": "Smaller than the top 100, so liquidity is thinner; a 19% move in a day shows extreme volatility; check who holds the supply and upcoming token unlocks before trusting the price.",
       "sources": [
+        {
+          "title": "Cryptonews.net: Starknet (STRK) Price Jumps 35% in a Week as Most Top Coins Fall",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tSVJfSVBZNkNmVFlxZTM4MV9jRUlJWmRTY3RyXzhBVkI2UllEckNtMFBNdHRwSE8wblZrOUduQ011OGp1NjZUVUtvRjlvMnpkQWlfc1A4cjR5dw?oc=5"
+        },
         {
           "title": "Traders Union: Starknet soars around 12.5% amid sustained bullish trend and technical strength",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkRFT3UyZ00zNmpraWlHSzFGaTFQcFhkSEFJaEVnTWI3THVJcVhFb2IxZzZSbTNBbGZQZlA4ZklMTXFObjMtQTZiTnNwMWhuWHZsMXJpSWxUQjZxRXJfWC1veXViVkU3d1NaMmpobENaTVdadTdmWUx4NE8yZmliRTVta0hRLVQ2bXgxd0VsLXlDVFU2ZDdZbWJhZm1ZSjRYRXViTDJn?oc=5"
@@ -670,38 +674,44 @@
       ]
     },
     {
-      "name": "World Liberty Financial",
-      "symbol": "WLFI",
-      "what": "World Liberty Financial (WLFI) is ranked #154 by market value (about $183,042,924) and is one of the most-searched coins on CoinGecko right now.",
-      "why": "Recent coverage: “Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low” (CryptoPotato); “Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay $36,523.26 in Legal Costs” (PrimeXBT).",
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "what": "Useless Coin (USELESS) is ranked #186 by market value (about $130,737,986) and is one of the most-searched coins on CoinGecko right now.",
+      "why": "It is trending on CoinGecko after moving +13.9% in 24 hours; we found no specific headlines in our feeds.",
       "risk": "high",
       "redFlags": "Smaller than the top 100, so liquidity is thinner; check who holds the supply and upcoming token unlocks before trusting the price.",
       "sources": [
         {
-          "title": "CryptoPotato: Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzBvYS14Y3llc29OZjM4ODE1MFFYXzZxelVDSXl1QlJranozRDBwbFVkSHV1UUo0QVFHbWNLMFBTNDluYkdfaC1Ua0NIMXFtTHIzWE80MnMyNklmRU8yVWpIX2VqTGVGamZIaVNETE1reExDRFFMRXREMl9oY3Y0dkRwQUlKZ2ZCdzVpcWpFSEw3YXZlbjYxcGozMC1oalJubTF5Tg?oc=5"
-        },
-        {
-          "title": "PrimeXBT: Justin Sun Refiles WLFI Lawsuit in California as World Liberty Agrees to Pay…",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVZvdkFRY3NXZUZTLXVoQnlycFVBUkJIQ2ZNQ2VOTXlRX1UtdWtBUlZid1BzUjRCRFJ4VnRJdkhFQWw3dzk0a2lqOEs1Q2haWFE4YnhnQmVrTk9yVldYbnVqb1FjOExDWldGU29VSVZOSjF1OFNhTUpqa2pOdGx2a2JVd3RseFoyQmRCQkhuQ3pBZG1IU1llMFhTZ3lnZWhwNkJBb2hCWThTYlU?oc=5"
-        },
-        {
-          "title": "CoinGecko: World Liberty Financial",
-          "url": "https://www.coingecko.com/en/coins/world-liberty-financial"
+          "title": "CoinGecko: Useless Coin",
+          "url": "https://www.coingecko.com/en/coins/useless-3"
         }
       ]
     },
     {
       "name": "Pons",
       "symbol": "PONS",
-      "what": "Pons (PONS) is ranked #222 by market value (about $103,901,189) and is one of the most-searched coins on CoinGecko right now.",
-      "why": "It is trending on CoinGecko after moving +4.8% in 24 hours; we found no specific headlines in our feeds.",
+      "what": "Pons (PONS) is ranked #223 by market value (about $103,048,967) and is one of the most-searched coins on CoinGecko right now.",
+      "why": "It is trending on CoinGecko after moving −1.2% in 24 hours; we found no specific headlines in our feeds.",
       "risk": "high",
       "redFlags": "Smaller than the top 100, so liquidity is thinner; check who holds the supply and upcoming token unlocks before trusting the price.",
       "sources": [
         {
           "title": "CoinGecko: Pons",
           "url": "https://www.coingecko.com/en/coins/pons"
+        }
+      ]
+    },
+    {
+      "name": "SPX6900",
+      "symbol": "SPX",
+      "what": "SPX6900 (SPX) is ranked #130 by market value (about $230,707,361) and is one of the most-searched coins on CoinGecko right now.",
+      "why": "It is trending on CoinGecko after moving −3.6% in 24 hours; we found no specific headlines in our feeds.",
+      "risk": "high",
+      "redFlags": "Smaller than the top 100, so liquidity is thinner; check who holds the supply and upcoming token unlocks before trusting the price.",
+      "sources": [
+        {
+          "title": "CoinGecko: SPX6900",
+          "url": "https://www.coingecko.com/en/coins/spx6900"
         }
       ]
     }
